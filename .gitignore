@@ -1,0 +1,12 @@
+*.parquet
+data/
+dremio-data/
+jupyter_config/
+llm_init*/
+minio-data/
+.ipynb_checkpoints/
+__pycache__/
+spark-warehouse/
+out/
+spark-events/
+warehouse/
